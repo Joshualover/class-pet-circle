@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* 自定义样式 */
+@layer components {
+  .pet-card {
+    @apply bg-white rounded-2xl shadow-lg p-4 transform transition-all duration-300 hover:scale-105 hover:shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-success {
+    @apply bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .level-badge {
+    @apply bg-gradient-to-r from-yellow-400 to-orange-500 text-white font-bold px-3 py-1 rounded-full text-sm;
+  }
+  
+  .progress-bar {
+    @apply h-3 bg-gray-200 rounded-full overflow-hidden;
+  }
+  
+  .progress-fill {
+    @apply h-full bg-gradient-to-r from-green-400 to-blue-500 transition-all duration-500;
+  }
+}
+
+/* 宠物类型图标颜色 */
+.pet-cat { color: #f59e0b; }
+.pet-dog { color: #8b5cf6; }
+.pet-penguin { color: #3b82f6; }
+.pet-rabbit { color: #ec4899; }
+.pet-hamster { color: #f97316; }
